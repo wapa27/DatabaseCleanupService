@@ -1,0 +1,20 @@
+{
+  "name": "database-cleanup-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DatabaseCleanupService — runs cleanup_map_tables on PostgreSQL databases on a schedule",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "run-once": "node src/run-once.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "pg": "^8.13.1"
+  }
+}
